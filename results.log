@@ -1,0 +1,16 @@
+q=2: structure OK, |V|=7, absolutes=3, equality graph 2-regular on 3 vertices
+q=4: structure OK, |V|=21, absolutes=5, equality graph 4-regular on 15 vertices
+q=8: structure OK, |V|=73, absolutes=9, equality graph 8-regular on 63 vertices
+q=16: structure OK, |V|=273, absolutes=17, equality graph 16-regular on 255 vertices
+q=2: exhaustive OK, no deletion of 3 keeps delta>=2; unique deletion of 4 is L+nucleus
+q=4: exhaustive OK, no deletion of 5 keeps delta>=4; unique deletion of 6 is L+nucleus
+q=8: 2000 seeded random deletions of 9 vertices all have delta<8 (illustrative)
+q=16: 2000 seeded random deletions of 17 vertices all have delta<16 (illustrative)
+PASS
+q=4: structure OK (C implementation)
+q=8: structure OK (C implementation)
+q=4: exhaustive OK (C implementation)
+PASS
+q=8: ILP OK, |D|=9 infeasible, |D|=10 unique solution L+nucleus
+q=16: ILP OK, |D|=17 infeasible, |D|=18 unique solution L+nucleus
+PASS
